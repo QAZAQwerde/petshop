@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "category": "dog",
+    "title": "Бобик",
+    "breed": "Золотистый ретривер",
+    "image": "/images/dogs/dog1.jpg",
+    "age": "2 года",
+    "height": "Средний",
+    "character": "Добрый, ласковый, отлично ладит с детьми",
+    "likes": "Прогулки, воду, общение",
+    "price": 120000
+  },
+  {
+    "id": 2,
+    "category": "dog",
+    "title": "Рекс",
+    "breed": "Немецкая овчарка",
+    "image": "/images/dogs/dog2.jpg",
+    "age": "1 год",
+    "height": "Крупный",
+    "character": "Умный, преданный, быстро обучается",
+    "likes": "Тренировки, бег",
+    "price": 135000
+  },
+  {
+    "id": 3,
+    "category": "dog",
+    "title": "Макс",
+    "breed": "Лабрадор ретривер",
+    "image": "/images/dogs/dog3.webp",
+    "age": "3 года",
+    "height": "Крупный",
+    "character": "Спокойный, семейный",
+    "likes": "Детей, игры",
+    "price": 140000
+  },
+  {
+    "id": 4,
+    "category": "dog",
+    "title": "Лаки",
+    "breed": "Бигль",
+    "image": "/images/dogs/dog4.webp",
+    "age": "2 года",
+    "height": "Средний",
+    "character": "Весёлый, активный",
+    "likes": "Прогулки, исследовать",
+    "price": 115000
+  },
+  {
+    "id": 5,
+    "category": "dog",
+    "title": "Арчи",
+    "breed": "Французский бульдог",
+    "image": "/images/dogs/dog5.jpg",
+    "age": "1 год",
+    "height": "Маленький",
+    "character": "Ласковый, спокойный",
+    "likes": "Дом, людей",
+    "price": 150000
+  },
+  {
+    "id": 6,
+    "category": "dog",
+    "title": "Барон",
+    "breed": "Ротвейлер",
+    "image": "/images/dogs/dog6.jpg",
+    "age": "4 года",
+    "height": "Крупный",
+    "character": "Уравновешенный, защитник",
+    "likes": "Спокойствие",
+    "price": 160000
+  },
+  {
+    "id": 7,
+    "category": "dog",
+    "title": "Чарли",
+    "breed": "Кокер-спаниель",
+    "image": "/images/dogs/dog7.jpg",
+    "age": "2 года",
+    "height": "Средний",
+    "character": "Дружелюбный, игривый",
+    "likes": "Игры, внимание",
+    "price": 125000
+  },
+  {
+    "id": 8,
+    "category": "dog",
+    "title": "Оскар",
+    "breed": "Такса",
+    "image": "/images/dogs/dog8.jpg",
+    "age": "3 года",
+    "height": "Маленький",
+    "character": "Любопытный, смелый",
+    "likes": "Игрушки",
+    "price": 110000
+  },
+  {
+    "id": 9,
+    "category": "dog",
+    "title": "Джек",
+    "breed": "Джек-рассел-терьер",
+    "image": "/images/dogs/dog9.webp",
+    "age": "1 год",
+    "height": "Маленький",
+    "character": "Очень активный",
+    "likes": "Бегать, играть",
+    "price": 118000
+  },
+  {
+    "id": 10,
+    "category": "dog",
+    "title": "Тайсон",
+    "breed": "Американский стаффордширский терьер",
+    "image": "/images/dogs/dog10.jpg",
+    "age": "2 года",
+    "height": "Средний",
+    "character": "Смелый, ориентирован на хозяина",
+    "likes": "Активность",
+    "price": 145000
+  },
+
+  {
+    "id": 11,
+    "category": "cat",
+    "title": "Мурка",
+    "breed": "Британская короткошёрстная",
+    "image": "/images/cats/cat1.jpg",
+    "age": "2 года",
+    "character": "Спокойная и нежная",
+    "likes": "Тепло, тишину",
+    "price": 60000
+  },
+  {
+    "id": 12,
+    "category": "cat",
+    "title": "Сима",
+    "breed": "Шотландская вислоухая",
+    "image": "/images/cats/cat2.jpg",
+    "age": "1 год",
+    "character": "Игривый и ласковый",
+    "likes": "Игрушки",
+    "price": 65000
+  },
+  {
+    "id": 13,
+    "category": "cat",
+    "title": "Барсик",
+    "breed": "Сибирская кошка",
+    "image": "/images/cats/cat3.webp",
+    "age": "3 года",
+    "character": "Спокойный и умный",
+    "likes": "Уют",
+    "price": 70000
+  },
+  {
+    "id": 14,
+    "category": "cat",
+    "title": "Луна",
+    "breed": "Мейн-кун",
+    "image": "/images/cats/cat4.jpg",
+    "age": "2 года",
+    "character": "Добродушная и контактная",
+    "likes": "Общение",
+    "price": 90000
+  },
+  {
+    "id": 15,
+    "category": "cat",
+    "title": "Том",
+    "breed": "Абиссинская кошка",
+    "image": "/images/cats/cat5.jpg",
+    "age": "2 года",
+    "character": "Активный и любознательный",
+    "likes": "Игры",
+    "price": 75000
+  },
+  {
+    "id": 16,
+    "category": "cat",
+    "title": "Клео",
+    "breed": "Бенгальская кошка",
+    "image": "/images/cats/cat6.jpg",
+    "age": "1 год",
+    "character": "Энергичная",
+    "likes": "Исследовать",
+    "price": 85000
+  },
+  {
+    "id": 17,
+    "category": "cat",
+    "title": "Рыжик",
+    "breed": "Домашняя короткошёрстная",
+    "image": "/images/cats/cat7.jpg",
+    "age": "3 года",
+    "character": "Ласковый",
+    "likes": "Людей",
+    "price": 55000
+  },
+  {
+    "id": 18,
+    "category": "cat",
+    "title": "Снежок",
+    "breed": "Персидская кошка",
+    "image": "/images/cats/cat8.jpg",
+    "age": "4 года",
+    "character": "Спокойный",
+    "likes": "Покой",
+    "price": 80000
+  },
+  {
+    "id": 19,
+    "category": "cat",
+    "title": "Мия",
+    "breed": "Русская голубая",
+    "image": "/images/cats/cat9.jpg",
+    "age": "1 год",
+    "character": "Нежная",
+    "likes": "Тишину",
+    "price": 72000
+  },
+  {
+    "id": 20,
+    "category": "cat",
+    "title": "Боня",
+    "breed": "Экзотическая короткошёрстная",
+    "image": "/images/cats/cat10.jpg",
+    "age": "5 лет",
+    "character": "Флегматичная",
+    "likes": "Спокойствие",
+    "price": 68000
+  },
+
+  {
+    "id": 21,
+    "category": "food",
+    "title": "Корм для собак Premium",
+    "image": "/images/food/food1.webp",
+    "description": "Для активных собак средних и крупных пород",
+    "price": 8500
+  },
+  {
+    "id": 22,
+    "category": "food",
+    "title": "Корм для щенков",
+    "image": "/images/food/food2.webp",
+    "description": "Сбалансированный рацион для роста",
+    "price": 7800
+  },
+  {
+    "id": 23,
+    "category": "food",
+    "title": "Гипоаллергенный корм",
+    "image": "/images/food/food3.webp",
+    "description": "Для чувствительного пищеварения",
+    "price": 9900
+  },
+  {
+    "id": 24,
+    "category": "food",
+    "title": "Корм для кошек Premium",
+    "image": "/images/food/food4.webp",
+    "description": "Полноценное питание для взрослых кошек",
+    "price": 7200
+  },
+  {
+    "id": 25,
+    "category": "food",
+    "title": "Корм для котят",
+    "image": "/images/food/food5.jpg",
+    "description": "Поддержка роста и иммунитета",
+    "price": 6800
+  },
+  {
+    "id": 26,
+    "category": "food",
+    "title": "Беззерновой корм",
+    "image": "/images/food/food6.jpg",
+    "description": "Подходит для аллергиков",
+    "price": 10500
+  },
+  {
+    "id": 27,
+    "category": "food",
+    "title": "Влажный корм",
+    "image": "/images/food/food7.jpg",
+    "description": "Натуральные ингредиенты",
+    "price": 5400
+  },
+  {
+    "id": 28,
+    "category": "food",
+    "title": "Корм с витаминами",
+    "image": "/images/food/food8.jpg",
+    "description": "Поддержка здоровья",
+    "price": 8800
+  },
+  {
+    "id": 29,
+    "category": "food",
+    "title": "Рацион для стерилизованных",
+    "image": "/images/food/food9.jpg",
+    "description": "Контроль веса",
+    "price": 9100
+  },
+  {
+    "id": 30,
+    "category": "food",
+    "title": "Натуральный корм",
+    "image": "/images/food/food10.webp",
+    "description": "Максимум пользы без добавок",
+    "price": 9600
+  }
+]
